@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Math AI — Mësuesi yt i Matematikës</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">∑</div><div><b>Math AI</b><small>Mësuesi yt i matematikës</small></div></div>
+  <span class="online"><i></i> Mësim interaktiv</span>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">GJIMNAZI · KLASAT 10–12</p>
+    <h1>Matematika bëhet<br><span>më e kuptueshme.</span></h1>
+    <p class="sub">Zgjidh ushtrimin vetë. Math AI kontrollon hapat, gjen gabimet dhe të shpjegon si ta përmirësosh zgjidhjen.</p>
+  </section>
+
+  <section class="panel">
+    <div class="section-title"><span class="number">01</span><div><h2>Zgjidh klasën dhe temën</h2><p>Fillo duke zgjedhur nivelin tënd.</p></div></div>
+    <div class="grades" role="group" aria-label="Zgjidh klasën">
+      <button class="grade active" data-grade="10"><b>10</b><span>Klasa</span></button>
+      <button class="grade" data-grade="11"><b>11</b><span>Klasa</span></button>
+      <button class="grade" data-grade="12"><b>12</b><span>Klasa</span></button>
+    </div>
+    <label for="topic">Tema e matematikës</label>
+    <select id="topic">
+      <option>Algjebër</option><option>Ekuacione dhe inekuacione</option>
+      <option>Funksione dhe grafikë</option><option>Gjeometri</option>
+      <option>Trigonometria</option><option>Progresione</option>
+      <option>Probabilitet dhe statistikë</option><option>Limite dhe derivime</option>
+      <option>Integrale</option><option>Të përgjithshme</option>
+    </select>
+  </section>
+
+  <section class="panel">
+    <div class="section-title"><span class="number">02</span><div><h2>Shkruaj ushtrimin</h2><p>Mund ta kopjosh nga libri ose fletorja.</p></div></div>
+    <label for="exercise">Ushtrimi</label>
+    <textarea id="exercise" rows="4" placeholder="Shembull: Zgjidh ekuacionin 2x + 5 = 17."></textarea>
+    <label for="solution">Zgjidhja jote</label>
+    <textarea id="solution" rows="5" placeholder="Shkruaj të gjithë hapat që ndoqe për ta zgjidhur..."></textarea>
+    <div class="hint">Këshillë: shkruaj çdo hap, jo vetëm përgjigjen përfundimtare.</div>
+    <button id="checkBtn" class="primary"><span>Kontrollo zgjidhjen me AI</span><b>→</b></button>
+    <div id="loading" class="loading" hidden><span class="spinner"></span> AI po kontrollon hapat e tu…</div>
+    <div id="result" class="result" hidden aria-live="polite"></div>
+  </section>
+
+  <section class="panel practice">
+    <div class="section-title"><span class="number">03</span><div><h2>Provo një ushtrim</h2><p>Ushtrime shembull për të praktikuar.</p></div></div>
+    <div class="sample">
+      <div><span class="tag">KLASA 10 · ALGJEBËR</span><p id="sampleText">Zgjidh ekuacionin: 3x − 7 = 11.</p></div>
+      <button id="useSample" class="secondary">Përdor ushtrimin</button>
+    </div>
+    <div class="sample">
+      <div><span class="tag">KLASA 11 · FUNKSIONE</span><p>Gjej vlerën e f(3), nëse f(x) = 2x² − 1.</p></div>
+      <button class="secondary sample-use" data-grade="11" data-exercise="Gjej vlerën e f(3), nëse f(x) = 2x² − 1." data-topic="Funksione dhe grafikë">Përdor ushtrimin</button>
+    </div>
+    <div class="sample">
+      <div><span class="tag">KLASA 12 · DERIVIME</span><p>Gjej derivatin e funksionit f(x) = 4x³ − 2x + 5.</p></div>
+      <button class="secondary sample-use" data-grade="12" data-exercise="Gjej derivatin e funksionit f(x) = 4x³ − 2x + 5." data-topic="Limite dhe derivime">Përdor ushtrimin</button>
+    </div>
+  </section>
+  <p class="foot">Math AI · Mëso me hapa, përparoni çdo ditë.</p>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
